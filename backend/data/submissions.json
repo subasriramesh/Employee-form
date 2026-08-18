@@ -1,0 +1,80 @@
+[
+  {
+    "Issue_ID": "ISS001",
+    "Submission_ID": "SUB001",
+    "Employee_Name": "Employee A",
+    "Employee_Department": "IT",
+    "Floor": "2nd Floor",
+    "Issue_Description": "AC problem",
+    "Issue_Category": "Infrastructure",
+    "Suggested_Solution": "Service AC",
+    "Frequency": "Weekly",
+    "Is_Resolved": "No",
+    "Submitted_At": "2026-08-15 17:01:20"
+  },
+  {
+    "Issue_ID": "ISS002",
+    "Submission_ID": "SUB001",
+    "Employee_Name": "Employee A",
+    "Employee_Department": "IT",
+    "Floor": "2nd Floor",
+    "Issue_Description": "Lift problem",
+    "Issue_Category": "Infrastructure",
+    "Suggested_Solution": "Regular maintenance",
+    "Frequency": "Occasionally",
+    "Is_Resolved": "No",
+    "Submitted_At": "2026-08-15 17:01:20"
+  },
+  {
+    "Issue_ID": "ISS003",
+    "Submission_ID": "SUB001",
+    "Employee_Name": "Employee A",
+    "Employee_Department": "IT",
+    "Floor": "2nd Floor",
+    "Issue_Description": "WiFi problem",
+    "Issue_Category": "IT/Technology",
+    "Suggested_Solution": "Improve network",
+    "Frequency": "Daily",
+    "Is_Resolved": "Yes",
+    "Submitted_At": "2026-08-15 17:01:20"
+  },
+  {
+    "Issue_ID": "ISS004",
+    "Submission_ID": "SUB002",
+    "Employee_Name": "j",
+    "Employee_Department": "HR",
+    "Floor": "2nd Floor",
+    "Issue_Description": "hbjbk",
+    "Issue_Category": "IT/Technology",
+    "Suggested_Solution": "hbjunhmk",
+    "Frequency": "Daily",
+    "Is_Resolved": "Yes",
+    "Submitted_At": "2026-08-15 17:04:58"
+  },
+  {
+    "Issue_ID": "ISS005",
+    "Submission_ID": "SUB002",
+    "Employee_Name": "j",
+    "Employee_Department": "HR",
+    "Floor": "2nd Floor",
+    "Issue_Description": "kmjlkm",
+    "Issue_Category": "IT/Technology",
+    "Suggested_Solution": "bhjbkj",
+    "Frequency": "Weekly",
+    "Is_Resolved": "Yes",
+    "Submitted_At": "2026-08-15 17:04:58"
+  },
+  {
+    "Issue_ID": "ISS006",
+    "Submission_ID": "SUB003",
+    "Employee_Name": "h",
+    "Employee_Department": "IT",
+    "Floor": "3rd Floor",
+    "Issue_Description": "fgh",
+    "Issue_Category": "Other",
+    "Suggested_Solution": "fgfdhtrr",
+    "Frequency": "Daily",
+    "Is_Resolved": "Yes",
+    "Submitted_At": "2026-08-16 06:21:43"
+  }
+]

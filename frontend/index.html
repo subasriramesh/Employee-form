@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Workplace Issue Reporting</title>
+  <meta name="description" content="Submit workplace issues to help improve facility and operational support.">
+  <!-- Google Fonts: Inter + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Clean Header for Employees -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand">
+        <div class="brand-icon">
+          <i data-lucide="shield-alert"></i>
+        </div>
+        <div class="brand-text">
+          <span class="app-tag">Workplace Support Portal</span>
+          <h1 class="header-title">Employee Workplace Issue Reporting</h1>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="main-wrapper">
+    <div class="container">
+
+      <!-- Form Instructions Banner -->
+      <section class="intro-card card">
+        <div class="intro-content">
+          <div class="intro-badge">
+            <i data-lucide="info"></i> Employee Form
+          </div>
+          <p class="intro-description">
+            Please report any issues you are facing in the workplace. You can report multiple issues by clicking 'Add Another Issue'.
+          </p>
+        </div>
+      </section>
+
+      <!-- Success Notification Toast Banner -->
+      <div id="toast-banner" class="toast-banner hidden">
+        <div class="toast-icon">
+          <i data-lucide="check-circle-2"></i>
+        </div>
+        <div class="toast-message">
+          <h4 id="toast-title">Submission Successful</h4>
+          <p id="toast-text">Thank you! Your workplace issue(s) have been submitted successfully.</p>
+        </div>
+        <button type="button" class="toast-close" id="toast-close-btn">&times;</button>
+      </div>
+
+      <!-- Main Submission Form -->
+      <form id="issue-form" novalidate>
+
+        <!-- Section 1: Employee Details -->
+        <div class="card form-section">
+          <div class="section-header">
+            <div class="section-number">1</div>
+            <div>
+              <h2 class="section-title">Employee Details</h2>
+              <p class="section-subtitle">Provide your workplace contact information.</p>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <!-- 1. Employee Name -->
+            <div class="form-group">
+              <label for="employeeName" class="form-label">
+                Employee Name <span class="required">*</span>
+              </label>
+              <div class="input-wrapper">
+                <i data-lucide="user" class="input-icon"></i>
+                <input 
+                  type="text" 
+                  id="employeeName" 
+                  name="employeeName" 
+                  class="form-control" 
+                  placeholder="Enter your full name" 
+                  required
+                >
+              </div>
+              <div class="error-msg" id="err-employeeName">Please enter your full name.</div>
+            </div>
+
+            <!-- 2. Department -->
+            <div class="form-group">
+              <label for="department" class="form-label">
+                Department <span class="required">*</span>
+              </label>
+              <div class="input-wrapper">
+                <i data-lucide="building-2" class="input-icon"></i>
+                <select id="department" name="department" class="form-control" required>
+                  <option value="" disabled selected>Select Department</option>
+                  <option value="Development">Development</option>
+                  <option value="Testing">Testing</option>
+                  <option value="DevOps">DevOps</option>
+                  <option value="Cybersecurity">Cybersecurity</option>
+                  <option value="ERP">ERP</option>
+                  <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="Finance">Finance</option>
+                  <option value="Design">Design</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="error-msg" id="err-department">Please select your department.</div>
+            </div>
+
+            <!-- 3. Floor -->
+            <div class="form-group">
+              <label for="floor" class="form-label">
+                Floor <span class="required">*</span>
+              </label>
+              <div class="input-wrapper">
+                <i data-lucide="layers" class="input-icon"></i>
+                <select id="floor" name="floor" class="form-control" required>
+                  <option value="" disabled selected>Select Floor</option>
+                  <option value="2nd Floor">2nd Floor</option>
+                  <option value="3rd Floor">3rd Floor</option>
+                </select>
+              </div>
+              <div class="error-msg" id="err-floor">Please select your floor location.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Dynamic Issues Container -->
+        <div class="issues-wrapper">
+          <div class="issues-header">
+            <div>
+              <h2 class="section-title">Workplace Issues</h2>
+              <p class="section-subtitle">Describe the issue(s) you are facing.</p>
+            </div>
+            <div class="issue-counter-tag">
+              <span id="issue-count">1 Issue</span> Added
+            </div>
+          </div>
+
+          <!-- Dynamic Cards Container -->
+          <div id="issues-container"></div>
+
+          <!-- Dynamic Issue Actions -->
+          <div class="issues-actions">
+            <button type="button" id="add-issue-btn" class="btn btn-outline">
+              <i data-lucide="plus-circle"></i>
+              <span>+ Add Another Issue</span>
+            </button>
+            <button type="button" id="duplicate-issue-btn" class="btn btn-ghost" title="Duplicate previous issue values for quick entry">
+              <i data-lucide="copy"></i>
+              <span>Duplicate Last Issue</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Form Footer -->
+        <div class="form-footer card">
+          <button type="submit" id="submit-btn" class="btn btn-primary btn-large">
+            <i data-lucide="send"></i>
+            <span>Submit</span>
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
